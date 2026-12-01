@@ -1,6 +1,11 @@
 {
   "feed": [
     {
+      "title": "Call for Beta Readers",
+      "link": "https://www.autodidacts.io/beta-readers-wanted/",
+      "published": "Mon, 30 Nov 2026 23:59:00 GMT"
+    },
+    {
       "title": "Open Source, Local, Speech-to-Speech Language Tutor in ~46 lines of Bash",
       "link": "https://www.autodidacts.io/open-source-local-ai-speech-to-speech-language-tutor/",
       "published": "Mon, 30 Nov 2026 04:37:46 GMT"
