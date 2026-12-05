@@ -1,6 +1,11 @@
 {
   "feed": [
     {
+      "title": "Як зрозуміти українців: довіра, корупція, ідентичність і культура суперечок",
+      "link": "https://tlfrd.substack.com/p/57c",
+      "published": "Wed, 02 Dec 2026 06:48:13 GMT"
+    },
+    {
       "title": "Call for Beta Readers",
       "link": "https://www.autodidacts.io/beta-readers-wanted/",
       "published": "Mon, 30 Nov 2026 23:59:00 GMT"
@@ -31,9 +36,49 @@
       "published": "Wed, 25 Nov 2026 00:00:00 GMT"
     },
     {
+      "title": "What is Friendship?",
+      "link": "https://snyder.substack.com/p/what-is-friendship",
+      "published": "Tue, 24 Nov 2026 19:23:51 GMT"
+    },
+    {
+      "title": "Куда я жмав #33",
+      "link": "https://vtlk.substack.com/p/33",
+      "published": "Tue, 24 Nov 2026 18:29:09 GMT"
+    },
+    {
       "title": "Куда я жмав #33",
       "link": "https://gallery21.blog/2026/11/24/%d0%ba%d1%83%d0%b4%d0%b0-%d1%8f-%d0%b6%d0%bc%d0%b0%d0%b2-33/",
       "published": "Tue, 24 Nov 2026 18:22:22 +0000"
+    },
+    {
+      "title": "Велика ілюзія знижок: психологія та економіка акцій. Справжня вигода чи маніпуляції?",
+      "link": "https://dariiavozna.substack.com/p/0df",
+      "published": "Tue, 24 Nov 2026 11:49:58 GMT"
+    },
+    {
+      "title": "Now We Act (From Ukraine 2/2): With Rep. Jim Himes on Investigation and Reform",
+      "link": "https://snyder.substack.com/p/now-we-act-from-ukraine-22-with-rep",
+      "published": "Sat, 21 Nov 2026 13:24:55 GMT"
+    },
+    {
+      "title": "Now We Act (from Ukraine 1/2): Live with Senator Elissa Slotkin on Security and Leadership",
+      "link": "https://snyder.substack.com/p/now-we-act-from-ukraine-12-live-with",
+      "published": "Fri, 20 Nov 2026 23:56:48 GMT"
+    },
+    {
+      "title": "Now We Act: With Senator Ruben Gallego on Exposing the Conspiracies",
+      "link": "https://snyder.substack.com/p/now-we-act-with-senator-ruben-gallego",
+      "published": "Wed, 18 Nov 2026 22:21:29 GMT"
+    },
+    {
+      "title": "Now We Act: With Rep. Raja Krishnamoorthi on the Strength of Democracy",
+      "link": "https://snyder.substack.com/p/now-we-act-with-rep-raja-krishnamoorthi",
+      "published": "Wed, 18 Nov 2026 17:05:35 GMT"
+    },
+    {
+      "title": "Now We Act: With Rep. Jamie Raskin on the Constitution vs. Corruption",
+      "link": "https://snyder.substack.com/p/now-we-act-with-rep-jamie-raskin",
+      "published": "Wed, 18 Nov 2026 13:46:28 GMT"
     },
     {
       "title": "Piping Hot: how hard can it be to have a realtime, unbuffered,  streaming, non-newline-delimited regex filter pipeline in Bash?",
@@ -41,9 +86,39 @@
       "published": "Tue, 17 Nov 2026 22:44:17 GMT"
     },
     {
+      "title": "Now We Act: With Rep.-Elect Brad Lander on Cooperation vs. Corruption",
+      "link": "https://snyder.substack.com/p/now-we-act-with-rep-elect-brad-lander",
+      "published": "Tue, 17 Nov 2026 22:32:29 GMT"
+    },
+    {
+      "title": "Now We Act: With Senator Sheldon Whitehouse on Dark Money and a Brighter Future",
+      "link": "https://snyder.substack.com/p/now-we-act-with-senator-sheldon-whitehouse",
+      "published": "Tue, 17 Nov 2026 19:01:28 GMT"
+    },
+    {
+      "title": "Now We Act: With Rep. Sarah McBride on Care and Freedom",
+      "link": "https://snyder.substack.com/p/now-we-act-with-rep-sarah-mcbride",
+      "published": "Tue, 17 Nov 2026 15:55:06 GMT"
+    },
+    {
+      "title": "Oleh Kadanov - Ukrainian War Poems (Issue #15)",
+      "link": "https://7uapoems.substack.com/p/oleh-kadanov-ukrainian-war-poems",
+      "published": "Mon, 16 Nov 2026 18:32:47 GMT"
+    },
+    {
+      "title": "On “Backtalker” with Kimberlé Crenshaw",
+      "link": "https://snyder.substack.com/p/on-backtalker-with-kimberle-crenshaw",
+      "published": "Sun, 15 Nov 2026 14:22:56 GMT"
+    },
+    {
       "title": "Software has no value",
       "link": "https://swizec.com/blog/software-has-no-value",
       "published": "Sat, 14 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Куда я жмав #32",
+      "link": "https://vtlk.substack.com/p/32",
+      "published": "Thu, 12 Nov 2026 19:37:54 GMT"
     },
     {
       "title": "Куда я жмав #32",
@@ -67,8 +142,23 @@
     },
     {
       "title": "«О Уоммібатто»: як прерафаеліти стали одержимі вомбатами",
+      "link": "https://vtlk.substack.com/p/3e4",
+      "published": "Sat, 07 Nov 2026 15:46:58 GMT"
+    },
+    {
+      "title": "«О Уоммібатто»: як прерафаеліти стали одержимі вомбатами",
       "link": "https://gallery21.blog/2026/11/07/%d0%be-%d1%83%d0%be%d0%bc%d0%bc%d1%96%d0%b1%d0%b0%d1%82%d1%82%d0%be-%d1%8f%d0%ba-%d0%bf%d1%80%d0%b5%d1%80%d0%b0%d1%84%d0%b0%d0%b5%d0%bb%d1%96%d1%82%d0%b8-%d1%81%d1%82%d0%b0%d0%bb%d0%b8/",
       "published": "Sat, 07 Nov 2026 15:37:08 +0000"
+    },
+    {
+      "title": "The war changed classic PR: it's important to know not only what to say, but also when to remain silent",
+      "link": "https://tlfrd.substack.com/p/the-war-changed-classic-pr-its-important",
+      "published": "Sat, 07 Nov 2026 07:19:17 GMT"
+    },
+    {
+      "title": "Війна змінила класичний PR: важливо знати не лише що говорити, а й коли мовчати",
+      "link": "https://tlfrd.substack.com/p/pr",
+      "published": "Sat, 07 Nov 2026 06:53:20 GMT"
     },
     {
       "title": "How do we auto-approve and merge 60% of PRs?",
@@ -86,6 +176,11 @@
       "published": "Fri, 06 Nov 2026 05:34:36 GMT"
     },
     {
+      "title": "Фотографії Едварда Кертіса: церемоніальне вбрання й маски кваквака'вакв (бл. 1914)",
+      "link": "https://vtlk.substack.com/p/1914",
+      "published": "Thu, 05 Nov 2026 18:48:35 GMT"
+    },
+    {
       "title": "Фотографії Едварда Кертіса: церемоніальне вбрання й маски кваквака’вакв (бл. 1914)",
       "link": "https://gallery21.blog/2026/11/05/%d1%84%d0%be%d1%82%d0%be%d0%b3%d1%80%d0%b0%d1%84%d1%96%d1%97-%d0%b5%d0%b4%d0%b2%d0%b0%d1%80%d0%b4%d0%b0-%d0%ba%d0%b5%d1%80%d1%82%d1%96%d1%81%d0%b0-%d1%86%d0%b5%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%96/",
       "published": "Thu, 05 Nov 2026 18:46:46 +0000"
@@ -99,6 +194,11 @@
       "title": "Culture of blame",
       "link": "https://www.rozhkov.me/culture-of-blame/",
       "published": "Mon, 26 Oct 2026 07:24:00 GMT"
+    },
+    {
+      "title": "Кінець історії та останній новинний сайт",
+      "link": "https://media3.substack.com/p/end",
+      "published": "Mon, 26 Oct 2026 06:31:09 GMT"
     },
     {
       "title": "iPhone Duo",
@@ -211,6 +311,16 @@
       "published": "Sun, 12 Jul 2026 15:00:00 +0000"
     },
     {
+      "title": "Теорія мовних ігор",
+      "link": "https://media3.substack.com/p/apologia",
+      "published": "Sun, 05 Apr 2026 14:01:59 GMT"
+    },
+    {
+      "title": "Що таке медіа",
+      "link": "https://media3.substack.com/p/a2e",
+      "published": "Sun, 22 Feb 2026 16:02:24 GMT"
+    },
+    {
       "title": "Practicing design and website rehaul",
       "link": "https://sinja.io/blog/website-redesign-february-2026",
       "published": "Sun, 15 Feb 2026 00:00:00 GMT"
@@ -234,6 +344,11 @@
       "title": "How I built a notebook inside Obsidian",
       "link": "https://sinja.io/blog/how-i-built-notebook-in-obisidian-emera",
       "published": "Fri, 07 Nov 2025 00:00:00 GMT"
+    },
+    {
+      "title": "Miss me?",
+      "link": "https://toytakeorg.substack.com/p/miss-me",
+      "published": "Mon, 03 Nov 2025 13:19:27 GMT"
     },
     {
       "title": "Старі фото. 4-та ранку. Кейт Мосс. Та флешбеки з фотосесій.",
@@ -294,6 +409,31 @@
       "title": "Building an AI toolbar for text editors",
       "link": "https://chrisnicholas.dev/blog/building-an-ai-toolbar-for-text-editors",
       "published": "Tue, 09 Jul 2024 00:00:00 GMT"
+    },
+    {
+      "title": "Правильний вибір",
+      "link": "https://blnk.substack.com/p/f74",
+      "published": "Wed, 08 May 2024 12:59:29 GMT"
+    },
+    {
+      "title": "Концепція: Працювати в ЗСУ",
+      "link": "https://blnk.substack.com/p/197",
+      "published": "Wed, 01 May 2024 11:52:34 GMT"
+    },
+    {
+      "title": "#тойтаке. Лист №32",
+      "link": "https://toytakeorg.substack.com/p/32",
+      "published": "Fri, 19 Apr 2024 07:18:50 GMT"
+    },
+    {
+      "title": "Геть від раціонального",
+      "link": "https://blnk.substack.com/p/d35",
+      "published": "Tue, 16 Apr 2024 15:07:04 GMT"
+    },
+    {
+      "title": "#тойтаке. Лист №31",
+      "link": "https://toytakeorg.substack.com/p/31",
+      "published": "Thu, 28 Mar 2024 09:15:08 GMT"
     },
     {
       "title": "Airfoil",
