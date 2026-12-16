@@ -1,6 +1,16 @@
 {
   "feed": [
     {
+      "title": "(Не)безпечне середовище",
+      "link": "https://www.rozhkov.me/unsafe-environment/",
+      "published": "Wed, 16 Dec 2026 07:24:00 GMT"
+    },
+    {
+      "title": "Interview about AI agents, code review, and Owning What You Ship",
+      "link": "https://swizec.com/blog/interview-about-ai-agents-code-review-and-owning-what-you-ship",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+    },
+    {
       "title": "Vibe coding is the new spreadsheet",
       "link": "https://swizec.com/blog/vibe-coding-is-the-new-spreadsheet",
       "published": "Sat, 12 Dec 2026 00:00:00 GMT"
@@ -66,11 +76,6 @@
       "published": "Mon, 02 Nov 2026 15:45:07 GMT"
     },
     {
-      "title": "Culture of blame",
-      "link": "https://www.rozhkov.me/culture-of-blame/",
-      "published": "Mon, 26 Oct 2026 07:24:00 GMT"
-    },
-    {
       "title": "iPhone Duo",
       "link": "https://kos.fm/sidenotes/iphone-duo/",
       "published": "Sat, 24 Oct 2026 09:00:00 +0300"
@@ -81,19 +86,9 @@
       "published": "Fri, 23 Oct 2026 23:29:39 +0000"
     },
     {
-      "title": "Пройшов Cyberpunk 2077 + Phantom Liberty та подивився «Cyberpunk: Edgerunners»",
-      "link": "https://www.rozhkov.me/cyberpunk-2077/",
-      "published": "Fri, 23 Oct 2026 06:24:48 GMT"
-    },
-    {
       "title": "Літо 2026",
       "link": "https://kos.fm/summer-2026/",
       "published": "Fri, 23 Oct 2026 09:00:00 +0300"
-    },
-    {
-      "title": "Розмір має значення: IC track",
-      "link": "https://www.rozhkov.me/size-matters/",
-      "published": "Mon, 19 Oct 2026 06:24:48 GMT"
     },
     {
       "title": "Pearson Park",
