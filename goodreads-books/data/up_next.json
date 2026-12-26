@@ -1,6 +1,18 @@
 {
   "books": [
     {
+      "title": "This Naked Mind: Control Alcohol, Find Freedom, Discover Happiness & Change Your Life",
+      "author": "Annie Grace",
+      "cover_url": "https://raw.githubusercontent.com/Vadimkin/vadymklymenko-ops/main/goodreads-books/data/images/27202127.webp",
+      "review_url": "https://www.goodreads.com/review/show/9208885654",
+      "rating": null,
+      "date_started": null,
+      "date_read": null,
+      "is_reading_now": false,
+      "own": false,
+      "progress": null
+    },
+    {
       "title": "The Fixer: Secrets for Saving Your Reputation in the Age of Viral Media",
       "author": "Michael S. Sitrick",
       "cover_url": "https://raw.githubusercontent.com/Vadimkin/vadymklymenko-ops/main/goodreads-books/data/images/37905784.webp",
@@ -77,18 +89,6 @@
       "author": "Андрій Сем’янків",
       "cover_url": "https://raw.githubusercontent.com/Vadimkin/vadymklymenko-ops/main/goodreads-books/data/images/61867327.webp",
       "review_url": "https://www.goodreads.com/review/show/8318331764",
-      "rating": null,
-      "date_started": null,
-      "date_read": null,
-      "is_reading_now": false,
-      "own": false,
-      "progress": null
-    },
-    {
-      "title": "Міжзоряний мандрівник",
-      "author": "Jack London",
-      "cover_url": "https://raw.githubusercontent.com/Vadimkin/vadymklymenko-ops/main/goodreads-books/data/images/25042058.webp",
-      "review_url": "https://www.goodreads.com/review/show/8318327325",
       "rating": null,
       "date_started": null,
       "date_read": null,
