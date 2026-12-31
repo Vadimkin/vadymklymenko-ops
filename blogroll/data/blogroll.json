@@ -1,6 +1,11 @@
 {
   "feed": [
     {
+      "title": "Throwing Out the Garbage",
+      "link": "https://www.autodidacts.io/sustainable-minimalism/",
+      "published": "Wed, 30 Dec 2026 22:48:28 GMT"
+    },
+    {
       "title": "Ближче до кілл-флоу",
       "link": "https://www.rozhkov.me/kill-flow-proximity/",
       "published": "Mon, 28 Dec 2026 07:24:00 GMT"
@@ -54,11 +59,6 @@
       "title": "If you liked it you shoulda put a linter on it",
       "link": "https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it",
       "published": "Tue, 08 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Call for Beta Readers",
-      "link": "https://www.autodidacts.io/beta-readers-wanted/",
-      "published": "Mon, 30 Nov 2026 23:59:00 GMT"
     },
     {
       "title": "The Leica reset",
