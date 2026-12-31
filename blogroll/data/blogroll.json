@@ -1,6 +1,11 @@
 {
   "feed": [
     {
+      "title": "Осінь 2026",
+      "link": "https://kos.fm/autumn-2026/",
+      "published": "Thu, 31 Dec 2026 10:00:00 +0200"
+    },
+    {
       "title": "Throwing Out the Garbage",
       "link": "https://www.autodidacts.io/sustainable-minimalism/",
       "published": "Wed, 30 Dec 2026 22:48:28 GMT"
@@ -81,19 +86,9 @@
       "published": "Sat, 24 Oct 2026 12:00:00 +0000"
     },
     {
-      "title": "iPhone Duo",
-      "link": "https://kos.fm/sidenotes/iphone-duo/",
-      "published": "Sat, 24 Oct 2026 09:00:00 +0300"
-    },
-    {
       "title": "Selfish Building",
       "link": "https://moretothat.com/selfish-building/",
       "published": "Fri, 23 Oct 2026 23:29:39 +0000"
-    },
-    {
-      "title": "Літо 2026",
-      "link": "https://kos.fm/summer-2026/",
-      "published": "Fri, 23 Oct 2026 09:00:00 +0300"
     },
     {
       "title": "Pearson Park",
@@ -104,11 +99,6 @@
       "title": "The new age of software",
       "link": "https://vanschneider.com/blog/the-new-age-of-software-from-the-desk-of-van-schneider-edition-279/",
       "published": "Mon, 12 Oct 2026 15:13:06 GMT"
-    },
-    {
-      "title": "Ted Lasso S04",
-      "link": "https://kos.fm/sidenotes/ted-lasso-s04/",
-      "published": "Sun, 11 Oct 2026 11:00:00 +0300"
     },
     {
       "title": "On the Spirit of Teaching",
